@@ -29,7 +29,7 @@ Java backend engineer with three years in banking and payments at Centrico, the 
 | [eWaste](https://github.com/sudeepsureshh/eWaste) | Full stack platform for electronic waste submission, with Stripe and PayPal payments (solo MSc project) | Spring Boot 3.2, Java 17, React 18, PostgreSQL |
 | [recola-utility-manager](https://github.com/sudeepsureshh/recola-utility-manager) | Offline-first Android app for landlords to manage properties and utility bills (MSc team project) | Kotlin, Jetpack Compose, Room |
 | [cinema-tickets-dwp](https://github.com/sudeepsureshh/cinema-tickets-dwp) | Ticket purchasing service with validation and unit tests | Java 21, JUnit |
-| MSc dissertation | Multi-camera person re-identification. A label-free filter raised precision from 0.45 to 0.72 across 280 tracklets | Python, PyTorch, YOLOv8, ByteTrack, OSNet |
+| [video-person-tracking](https://github.com/sudeepsureshh/video-person-tracking) | MSc dissertation: recognises the same person across shots in edited video. Adding a face cue raised pairwise precision from 0.45 to 0.72 | Python, PyTorch, YOLOv8, ByteTrack, OSNet |
 
 Currently building an iOS app in Swift for organising social badminton.
 
