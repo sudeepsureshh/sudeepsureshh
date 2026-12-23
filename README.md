@@ -25,7 +25,7 @@ Java backend engineer with three years in banking and payments at Centrico, the 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [outbox](https://github.com/sudeepsureshh/outbox) | Job application tracker with login, document storage and follow-up tracking | Java 21, Spring Boot 4, PostgreSQL, Flyway, Docker |
+| [job-application-tracker](https://github.com/sudeepsureshh/job-application-tracker) | Job application tracker with login, document storage and follow-up tracking | Java 21, Spring Boot 4, PostgreSQL, Flyway, Docker |
 | [eWaste](https://github.com/sudeepsureshh/eWaste) | Full stack platform for electronic waste submission, with Stripe and PayPal payments (solo MSc project) | Spring Boot 3.2, Java 17, React 18, PostgreSQL |
 | [recola-utility-manager](https://github.com/sudeepsureshh/recola-utility-manager) | Offline-first Android app for landlords to manage properties and utility bills (MSc team project) | Kotlin, Jetpack Compose, Room |
 | [cinema-tickets-dwp](https://github.com/sudeepsureshh/cinema-tickets-dwp) | Ticket purchasing service with validation and unit tests | Java 21, JUnit |
