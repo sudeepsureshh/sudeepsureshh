@@ -1,76 +1,52 @@
-# 👋 Hi, I'm Sudeep Suresh
+<p align="center">
+  <img src="assets/banner.svg" alt="Sudeep S, Java Backend Engineer" width="100%">
+</p>
 
-🎓 Aspiring MSc Advanced Computer Science Student @ University of Sheffield (Sept 2025)  
-💻 Software Developer | Backend Specialist | Java Enthusiast  
-🌍 Based in Vellore, India | Open to global collaboration  
+<p align="center">
+  <a href="https://sudeepsureshh.github.io/"><img src="https://img.shields.io/badge/Portfolio-0e7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/sudeeps16"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:sudeepsureshh@gmail.com"><img src="https://img.shields.io/badge/Email-ec4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
----
+## About me
 
-## 👨‍💻 About Me
+Java backend engineer with three years in banking and payments at Centrico, the technology arm of the Sella banking group. MSc Advanced Computer Science, University of Sheffield (Distinction, 2026). Based in the UK and open to backend and software engineering roles.
 
-I’m a passionate developer with experience in building scalable and efficient software solutions, currently working at **Centrico India Pvt Ltd**. My core strength lies in backend development using **Java**, **Spring Boot**, and **Microservices**, combined with a strong grasp of modern frontend frameworks like **React**.
+## What I have worked on
 
-In September 2025, I’ll be starting my master’s degree in **Advanced Computer Science** at the **University of Sheffield**, where I aim to further deepen my knowledge in distributed systems, cloud computing, and AI/ML.
+- **Configuration service used by 30+ projects.** Re-architected it from Java 7 and Oracle to Java 21, Spring WebFlux and MongoDB while keeping the API and client library backward compatible for every consumer. API response times fell by about 67% and query latency by about 30%.
+- **Oracle to MongoDB migration.** Owned it end to end: document model built around real query patterns, indexes, batch load with reconciliation, a read-with-fallback period, then cut-over.
+- **Event publishing with Apache Kafka.** Built the publisher that sends point-of-sale transaction events to downstream projects in near real time instead of by batch file, and consumers for configuration change events.
+- **CI/CD and testing.** Jenkins and GitLab CI pipelines with Docker and Maven, runtime cut by about 40%. Test coverage raised from about 20% to 55% with JUnit 5 and Mockito under a SonarQube gate.
 
----
+> Centrico's individual "I am Agile" award, 2025.
 
-## 🛠️ Technical Skills
+## Projects
 
-- **Languages**: Java, Python, Shell Script, SQL  
-- **Frameworks**: Spring Boot, Spring MVC, React, Angular, Flutter  
-- **Tools & Platforms**: Git, Jenkins, Docker, Maven, MongoDB, MySQL, Oracle, Bitbucket  
-- **Cloud & DevOps**: Azure (Certified), Google Cloud (Certified), CI/CD, Microservices  
-- **Other**: REST/SOAP APIs, Data Structures & Algorithms, POS Systems
+| Project | What it is | Stack |
+|---|---|---|
+| [outbox](https://github.com/sudeepsureshh/outbox) | Job application tracker with login, document storage and follow-up tracking | Java 21, Spring Boot 4, PostgreSQL, Flyway, Docker |
+| [eWaste](https://github.com/sudeepsureshh/eWaste) | Full stack platform for electronic waste submission, with Stripe and PayPal payments (solo MSc project) | Spring Boot 3.2, Java 17, React 18, PostgreSQL |
+| [recola-utility-manager](https://github.com/sudeepsureshh/recola-utility-manager) | Offline-first Android app for landlords to manage properties and utility bills (MSc team project) | Kotlin, Jetpack Compose, Room |
+| [cinema-tickets-dwp](https://github.com/sudeepsureshh/cinema-tickets-dwp) | Ticket purchasing service with validation and unit tests | Java 21, JUnit |
+| MSc dissertation | Multi-camera person re-identification. A label-free filter raised precision from 0.45 to 0.72 across 280 tracklets | Python, PyTorch, YOLOv8, ByteTrack, OSNet |
 
----
+Currently building an iOS app in Swift for organising social badminton.
 
-## 💼 Experience
+## Tools
 
-### Developer – Centrico India Pvt Ltd (Aug 2022 – Present)
-- Developed banking applications using Java, React, and Microservices.
-- Migrated legacy Java systems into modern, reactive architecture using Mono and Flux.
-- Integrated Oracle DB systems with MongoDB to enhance performance.
-- Designed automated CI/CD pipelines to streamline deployment.
-- Built POS endpoints, increasing system performance by 20%.
-- Automated data tasks via shell scripts, boosting operations by 40%.
+**Languages**
 
-### Data Analyst Intern – TakenMind Technologies (Jun 2021 – Sep 2021)
-- Used Pandas, NumPy, and SQL to process and analyze real-world datasets.
-- Delivered insights that improved data processing efficiency by 20%.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
----
+**Frameworks**
 
-## 🚀 Projects
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
-- **🎟️ Ticket Booking Website**  
-  Spring Boot + Angular + MySQL | Dockerized for scalability  
-  JWT Auth + Secure deployment with modern web stack  
+**Data and messaging**
 
-- **🛍️ E-Commerce Sentiment Analysis System**  
-  PHP + ML + Text Classification | 25% improvement in response latency  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-- **📺 Flix Buster**  
-  OTT application using Flutter and Dart | Reduced task completion time by 10%
+**Delivery and testing**
 
----
-
-## 📜 Certifications
-
-- Microsoft Certified: Azure Fundamentals  
-- Google Cloud Platform: Core Infrastructure & Advanced Architecture  
-- Cybersecurity & Internet of Things  
-
----
-
-## 📄 Resume
-
-[Click here to view my resume](./SudeepSuresh_CV.pdf)
-
----
-
-## 📫 Let's Connect
-
-- 📧 sudeepsureshh@gmail.com  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/sudeep16)  
-- 🌍 Always excited to collaborate and build something impactful!
-
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge)
